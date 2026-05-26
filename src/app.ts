@@ -11,6 +11,7 @@ import cors from '@fastify/cors'
 import helmet from '@fastify/helmet'
 import limiter from '@fastify/rate-limit'
 import throttle from '@fastify/throttle'
+import { typeorm } from '#plugins/typeorm'
 
 export const app = Fastify({
   logger: true,
@@ -30,6 +31,7 @@ await app.register(cors, {
   credentials: NODE_ENV === 'production',
 })
 
+await app.register(typeorm)
 await app.register(helmet, { global: true })
 await app.register(limiter, {
   max: LIMIT,
