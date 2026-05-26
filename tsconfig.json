@@ -19,6 +19,8 @@
     "noFallthroughCasesInSwitch": true,
     "allowUnusedLabels": true,
     "erasableSyntaxOnly": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
     
     "paths": { "#*": ["./src/*"] },
     "types": ["node"],
