@@ -10,6 +10,15 @@ if (!parsed.success) {
 
 export const {
   ALLOWED_ORIGINS,
+  DB_HOST,
+  DB_NAME,
+  DB_PASSWORD,
+  DB_PORT,
+  DB_USER,
+  JWT_REFRESH_EXPIRES,
+  JWT_REFRESH_KEY,
+  JWT_SECRET_EXPIRES,
+  JWT_SECRET_KEY,
   LIMIT,
   NODE_ENV,
   PORT,
