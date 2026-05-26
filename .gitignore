@@ -145,3 +145,6 @@ vite.config.ts.timestamp-*
 .vite/
 *.env*
 !.env.example
+
+# Temporary logs
+credentials.json
