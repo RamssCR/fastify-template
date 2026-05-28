@@ -9,10 +9,7 @@ import {
 } from '#config/environment'
 import { DataSource } from 'typeorm'
 import { Category } from '#models/category'
-import { Inventory } from '#models/inventory'
 import { Product } from '#models/product'
-import { Session } from '#models/session'
-import { User } from '#models/user'
 import fp from 'fastify-plugin'
 
 export const typeorm = fp(async (fastify, _options) => {
@@ -25,7 +22,7 @@ export const typeorm = fp(async (fastify, _options) => {
     database: DB_NAME,
     synchronize: false,
     logging: NODE_ENV === 'development',
-    entities: [Category, Inventory, Product, Session, User],
+    entities: [Category, Product],
   })
 
   try {
