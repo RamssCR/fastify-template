@@ -5,6 +5,11 @@ import {
   PORT,
   THROTTLE_MB_PER_SECOND,
 } from '#config/environment'
+import {
+  serializerCompiler,
+  validatorCompiler,
+  type ZodTypeProvider,
+} from 'fastify-type-provider-zod'
 import Fastify from 'fastify'
 import { basename } from 'node:path'
 import cors from '@fastify/cors'
@@ -12,10 +17,12 @@ import helmet from '@fastify/helmet'
 import limiter from '@fastify/rate-limit'
 import throttle from '@fastify/throttle'
 import { typeorm } from '#plugins/typeorm'
+import { routes } from '#routes'
 
-export const app = Fastify({
-  logger: true,
-})
+export const app = Fastify({ logger: true }).withTypeProvider<ZodTypeProvider>()
+
+app.setValidatorCompiler(validatorCompiler)
+app.setSerializerCompiler(serializerCompiler)
 
 await app.register(throttle, {
   bytesPerSecond: THROTTLE_MB_PER_SECOND,
@@ -45,6 +52,8 @@ app.get('/health', () => {
     uptime: process.uptime(),
   }
 })
+
+await app.register(routes, { prefix: '/api/v1' })
 
 if (
   basename(import.meta.url) === basename(process.argv[1]) &&
