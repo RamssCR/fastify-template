@@ -29,6 +29,7 @@
     "bcryptjs": "^3.0.3",
     "fastify": "^5.8.5",
     "fastify-plugin": "^5.1.0",
+    "fastify-type-provider-zod": "^6.1.0",
     "http-status": "^2.1.0",
     "pg": "^8.21.0",
     "reflect-metadata": "^0.2.2",
