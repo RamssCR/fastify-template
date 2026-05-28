@@ -1,0 +1,501 @@
+[
+	{
+		"stock": 120,
+		"name": "Apple iPhone 14",
+		"categories": [
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" },
+			{ "id": "b5e2d3c4-2f6a-4b9c-8d1e-3f4b5a6c7d8e", "name": "Mobile Phones" }
+		]
+	},
+	{
+		"stock": 45,
+		"name": "Samsung Galaxy S23",
+		"categories": [
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" },
+			{ "id": "b5e2d3c4-2f6a-4b9c-8d1e-3f4b5a6c7d8e", "name": "Mobile Phones" }
+		]
+	},
+	{
+		"stock": 200,
+		"name": "Sony WH-1000XM5 Headphones",
+		"categories": [
+			{ "id": "c6f3e4d5-3a7b-4c8d-9e2f-4a5b6c7d8e9f", "name": "Audio" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 75,
+		"name": "Bose QuietComfort 45",
+		"categories": [
+			{ "id": "c6f3e4d5-3a7b-4c8d-9e2f-4a5b6c7d8e9f", "name": "Audio" }
+		]
+	},
+	{
+		"stock": 350,
+		"name": "Dell XPS 13",
+		"categories": [
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 90,
+		"name": "MacBook Air M2",
+		"categories": [
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 500,
+		"name": "Amazon Echo Dot (5th Gen)",
+		"categories": [
+			{ "id": "e8f5a6b7-5c9d-4e0f-1a2b-6c7d8e9f0a1b", "name": "Smart Home" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 220,
+		"name": "Google Nest Thermostat",
+		"categories": [
+			{ "id": "e8f5a6b7-5c9d-4e0f-1a2b-6c7d8e9f0a1b", "name": "Smart Home" }
+		]
+	},
+	{
+		"stock": 60,
+		"name": "Fitbit Charge 5",
+		"categories": [
+			{ "id": "f9a6b7c8-6d0e-4f1a-2b3c-7d8e9f0a1b2c", "name": "Wearables" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 30,
+		"name": "Garmin Forerunner 255",
+		"categories": [
+			{ "id": "f9a6b7c8-6d0e-4f1a-2b3c-7d8e9f0a1b2c", "name": "Wearables" },
+			{ "id": "g1b2c3d4-7e8f-4a0b-3c2d-8e9f0a1b2c3d", "name": "Sports" }
+		]
+	},
+	{
+		"stock": 140,
+		"name": "Instant Pot Duo 7-in-1",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 85,
+		"name": "Ninja Air Fryer",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 310,
+		"name": "Keurig K-Elite",
+		"categories": [
+			{ "id": "i3d4e5f6-9a2b-4c1d-5e4f-0a1b2c3d4e5f", "name": "Coffee Makers" },
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 400,
+		"name": "Levi's 501 Original Jeans",
+		"categories": [
+			{ "id": "j4e5f6a7-0b3c-4d2e-6f5a-1b2c3d4e5f6a", "name": "Apparel" },
+			{ "id": "k5f6a7b8-1c4d-5e3f-7a6b-2c3d4e5f6a7b", "name": "Jeans" }
+		]
+	},
+	{
+		"stock": 260,
+		"name": "Nike Air Force 1",
+		"categories": [
+			{ "id": "l6a7b8c9-2d5e-6f4a-8b7c-3d4e5f6a7b8c", "name": "Footwear" },
+			{ "id": "m7b8c9d0-3e6f-7a5b-9c8d-4e5f6a7b8c9d", "name": "Sneakers" }
+		]
+	},
+	{
+		"stock": 150,
+		"name": "Adidas Ultraboost 22",
+		"categories": [
+			{ "id": "l6a7b8c9-2d5e-6f4a-8b7c-3d4e5f6a7b8c", "name": "Footwear" },
+			{ "id": "g1b2c3d4-7e8f-4a0b-3c2d-8e9f0a1b2c3d", "name": "Sports" }
+		]
+	},
+	{
+		"stock": 55,
+		"name": "The North Face Apex Jacket",
+		"categories": [
+			{ "id": "n8c9d0e1-4f7a-5b6c-0d9e-5f6a7b8c9d0e", "name": "Outerwear" },
+			{ "id": "j4e5f6a7-0b3c-4d2e-6f5a-1b2c3d4e5f6a", "name": "Apparel" }
+		]
+	},
+	{
+		"stock": 95,
+		"name": "Patagonia Better Sweater",
+		"categories": [
+			{ "id": "j4e5f6a7-0b3c-4d2e-6f5a-1b2c3d4e5f6a", "name": "Apparel" },
+			{ "id": "o9d0e1f2-5a8b-6c7d-1e0f-6a7b8c9d0e1f", "name": "Outdoor" }
+		]
+	},
+	{
+		"stock": 20,
+		"name": "Columbia Watertight II Jacket",
+		"categories": [
+			{ "id": "o9d0e1f2-5a8b-6c7d-1e0f-6a7b8c9d0e1f", "name": "Outdoor" },
+			{ "id": "n8c9d0e1-4f7a-5b6c-0d9e-5f6a7b8c9d0e", "name": "Outerwear" }
+		]
+	},
+	{
+		"stock": 430,
+		"name": "Cuisinart 12-Cup Coffee Maker",
+		"categories": [
+			{ "id": "i3d4e5f6-9a2b-4c1d-5e4f-0a1b2c3d4e5f", "name": "Coffee Makers" },
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 18,
+		"name": "Breville Barista Express",
+		"categories": [
+			{ "id": "i3d4e5f6-9a2b-4c1d-5e4f-0a1b2c3d4e5f", "name": "Coffee Makers" },
+			{ "id": "p0e1f2a3-6b9c-7d8e-2f1a-7b8c9d0e1f2a", "name": "Appliances" }
+		]
+	},
+	{
+		"stock": 270,
+		"name": "KitchenAid Stand Mixer",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 34,
+		"name": "Dyson V11 Torque Drive",
+		"categories": [
+			{ "id": "q1f2a3b4-7c0d-8e9f-3a2b-8c9d0e1f2a3b", "name": "Home Appliances" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 210,
+		"name": "Shark Navigator Vacuum",
+		"categories": [
+			{ "id": "q1f2a3b4-7c0d-8e9f-3a2b-8c9d0e1f2a3b", "name": "Home Appliances" }
+		]
+	},
+	{
+		"stock": 48,
+		"name": "Philips Hue White & Color Ambiance",
+		"categories": [
+			{ "id": "e8f5a6b7-5c9d-4e0f-1a2b-6c7d8e9f0a1b", "name": "Smart Home" },
+			{ "id": "r2a3b4c5-8d1e-9f0a-4b3c-9d0e1f2a3b4c", "name": "Lighting" }
+		]
+	},
+	{
+		"stock": 125,
+		"name": "Ring Video Doorbell Pro",
+		"categories": [
+			{ "id": "e8f5a6b7-5c9d-4e0f-1a2b-6c7d8e9f0a1b", "name": "Smart Home" },
+			{ "id": "s3b4c5d6-9e2f-0a1b-5c4d-0e1f2a3b4c5d", "name": "Security" }
+		]
+	},
+	{
+		"stock": 65,
+		"name": "Anker PowerCore 10000",
+		"categories": [
+			{ "id": "t4c5d6e7-0f3a-1b2c-6d5e-1f2a3b4c5d6e", "name": "Accessories" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 520,
+		"name": "SanDisk 128GB Ultra SD Card",
+		"categories": [
+			{ "id": "u5d6e7f8-1a4b-2c3d-7e6f-2a3b4c5d6e7f", "name": "Storage" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 32,
+		"name": "Logitech MX Master 3",
+		"categories": [
+			{ "id": "v6e7f8a9-2b5c-3d4e-8f7a-3b4c5d6e7f8a", "name": "Peripherals" },
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" }
+		]
+	},
+	{
+		"stock": 28,
+		"name": "Apple Magic Keyboard",
+		"categories": [
+			{ "id": "v6e7f8a9-2b5c-3d4e-8f7a-3b4c5d6e7f8a", "name": "Peripherals" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 410,
+		"name": "HP Envy 15",
+		"categories": [
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" }
+		]
+	},
+	{
+		"stock": 14,
+		"name": "Asus ROG Strix Gaming Laptop",
+		"categories": [
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" },
+			{ "id": "w7f8a9b0-3c6d-4e5f-9a8b-4c5d6e7f8a9b", "name": "Gaming" }
+		]
+	},
+	{
+		"stock": 360,
+		"name": "Sony PlayStation 5",
+		"categories": [
+			{ "id": "w7f8a9b0-3c6d-4e5f-9a8b-4c5d6e7f8a9b", "name": "Gaming" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 320,
+		"name": "Microsoft Xbox Series X",
+		"categories": [
+			{ "id": "w7f8a9b0-3c6d-4e5f-9a8b-4c5d6e7f8a9b", "name": "Gaming" }
+		]
+	},
+	{
+		"stock": 95,
+		"name": "Nintendo Switch OLED",
+		"categories": [
+			{ "id": "w7f8a9b0-3c6d-4e5f-9a8b-4c5d6e7f8a9b", "name": "Gaming" }
+		]
+	},
+	{
+		"stock": 250,
+		"name": "LEGO Star Wars Millennium Falcon",
+		"categories": [
+			{ "id": "x8a9b0c1-4d7e-5f6a-0b9c-5d6e7f8a9b0c", "name": "Toys" },
+			{ "id": "y9b0c1d2-5e8f-6a7b-1c0d-6e7f8a9b0c1d", "name": "Collectibles" }
+		]
+	},
+	{
+		"stock": 430,
+		"name": "Fisher-Price Infant to Toddler Rocker",
+		"categories": [
+			{ "id": "z0c1d2e3-6f9a-7b8c-2d1e-7f8a9b0c1d2e", "name": "Baby" }
+		]
+	},
+	{
+		"stock": 110,
+		"name": "Huggies Little Snugglers Size 3",
+		"categories": [
+			{ "id": "z0c1d2e3-6f9a-7b8c-2d1e-7f8a9b0c1d2e", "name": "Baby" },
+			{ "id": "aa1d2e3f-7g0h-8i9j-3k2l-8m9n0o1p2q3r", "name": "Personal Care" }
+		]
+	},
+	{
+		"stock": 85,
+		"name": "Seagate 2TB External HDD",
+		"categories": [
+			{ "id": "u5d6e7f8-1a4b-2c3d-7e6f-2a3b4c5d6e7f", "name": "Storage" }
+		]
+	},
+	{
+		"stock": 70,
+		"name": "Roku Streaming Stick+",
+		"categories": [
+			{ "id": "bb2e3f4a-8c1d-9e0f-4a3b-9c0d1e2f3a4b", "name": "Streaming" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 190,
+		"name": "Canon EOS R10",
+		"categories": [
+			{ "id": "cc3f4a5b-9d2e-0f1a-5b4c-0d1e2f3a4b5c", "name": "Cameras" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 26,
+		"name": "Nikon Z50",
+		"categories": [
+			{ "id": "cc3f4a5b-9d2e-0f1a-5b4c-0d1e2f3a4b5c", "name": "Cameras" }
+		]
+	},
+	{
+		"stock": 140,
+		"name": "GoPro HERO11 Black",
+		"categories": [
+			{ "id": "cc3f4a5b-9d2e-0f1a-5b4c-0d1e2f3a4b5c", "name": "Cameras" },
+			{ "id": "g1b2c3d4-7e8f-4a0b-3c2d-8e9f0a1b2c3d", "name": "Sports" }
+		]
+	},
+	{
+		"stock": 155,
+		"name": "Microsoft Surface Pro 9",
+		"categories": [
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 60,
+		"name": "Lenovo ThinkPad X1 Carbon",
+		"categories": [
+			{ "id": "d7e4f5a6-4b8c-4d9e-0f3a-5b6c7d8e9f0a", "name": "Computers" }
+		]
+	},
+	{
+		"stock": 135,
+		"name": "Belkin Surge Protector 12-Outlet",
+		"categories": [
+			{ "id": "t4c5d6e7-0f3a-1b2c-6d5e-1f2a3b4c5d6e", "name": "Accessories" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 47,
+		"name": "Ecovacs Deebot Robot Vacuum",
+		"categories": [
+			{ "id": "q1f2a3b4-7c0d-8e9f-3a2b-8c9d0e1f2a3b", "name": "Home Appliances" }
+		]
+	},
+	{
+		"stock": 210,
+		"name": "Brooks Ghost 14",
+		"categories": [
+			{ "id": "g1b2c3d4-7e8f-4a0b-3c2d-8e9f0a1b2c3d", "name": "Sports" },
+			{ "id": "l6a7b8c9-2d5e-6f4a-8b7c-3d4e5f6a7b8c", "name": "Footwear" }
+		]
+	},
+	{
+		"stock": 88,
+		"name": "Sennheiser HD 660 S",
+		"categories": [
+			{ "id": "c6f3e4d5-3a7b-4c8d-9e2f-4a5b6c7d8e9f", "name": "Audio" }
+		]
+	},
+	{
+		"stock": 300,
+		"name": "Hamilton Beach Slow Cooker",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 52,
+		"name": "Oral-B Pro 1000 Electric Toothbrush",
+		"categories": [
+			{ "id": "aa1d2e3f-7g0h-8i9j-3k2l-8m9n0o1p2q3r", "name": "Personal Care" }
+		]
+	},
+	{
+		"stock": 470,
+		"name": "Charmin Ultra Soft Toilet Paper (24 Pack)",
+		"categories": [
+			{ "id": "bb2e3f4a-8c1d-9e0f-4a3b-9c0d1e2f3a4b", "name": "Household" }
+		]
+	},
+	{
+		"stock": 33,
+		"name": "T-fal Nonstick Fry Pan 12-inch",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 72,
+		"name": "Yeti Rambler 30 oz Tumbler",
+		"categories": [
+			{ "id": "o9d0e1f2-5a8b-6c7d-1e0f-6a7b8c9d0e1f", "name": "Outdoor" },
+			{ "id": "cc3f4a5b-9d2e-0f1a-5b4c-0d1e2f3a4b5c", "name": "Cameras" }
+		]
+	},
+	{
+		"stock": 205,
+		"name": "Coleman Sundome 4-Person Tent",
+		"categories": [
+			{ "id": "o9d0e1f2-5a8b-6c7d-1e0f-6a7b8c9d0e1f", "name": "Outdoor" }
+		]
+	},
+	{
+		"stock": 44,
+		"name": "Canon PIXMA All-In-One Printer",
+		"categories": [
+			{ "id": "dd4a5b6c-0e1f-2a3b-8c7d-0e1f2a3b4c5d", "name": "Printers" },
+			{ "id": "a3f1c9b2-1d4e-4f7b-9a2d-0b1e2f3c4d5e", "name": "Electronics" }
+		]
+	},
+	{
+		"stock": 160,
+		"name": "Brother HL-L2350DW Laser Printer",
+		"categories": [
+			{ "id": "dd4a5b6c-0e1f-2a3b-8c7d-0e1f2a3b4c5d", "name": "Printers" }
+		]
+	},
+	{
+		"stock": 99,
+		"name": "Kleenex Facial Tissues (6 Pack)",
+		"categories": [
+			{ "id": "bb2e3f4a-8c1d-9e0f-4a3b-9c0d1e2f3a4b", "name": "Household" }
+		]
+	},
+	{
+		"stock": 23,
+		"name": "Rachael Ray Cookware Set",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 145,
+		"name": "OXO Good Grips 3-Piece Can Opener",
+		"categories": [
+			{ "id": "h2c3d4e5-8f1a-4b0c-4d3e-9f0a1b2c3d4e", "name": "Kitchen Appliances" }
+		]
+	},
+	{
+		"stock": 380,
+		"name": "Hanes Men's Crewneck T-Shirts (5 Pack)",
+		"categories": [
+			{ "id": "j4e5f6a7-0b3c-4d2e-6f5a-1b2c3d4e5f6a", "name": "Apparel" }
+		]
+	},
+	{
+		"stock": 66,
+		"name": "Dyson Airwrap Complete",
+		"categories": [
+			{ "id": "p0e1f2a3-6b9c-7d8e-2f1a-7b8c9d0e1f2a", "name": "Appliances" },
+			{ "id": "aa1d2e3f-7g0h-8i9j-3k2l-8m9n0o1p2q3r", "name": "Personal Care" }
+		]
+	},
+	{
+		"stock": 29,
+		"name": "Revlon One-Step Hair Dryer",
+		"categories": [
+			{ "id": "aa1d2e3f-7g0h-8i9j-3k2l-8m9n0o1p2q3r", "name": "Personal Care" }
+		]
+	},
+	{
+		"stock": 175,
+		"name": "Maytag Commercial-Grade Washer",
+		"categories": [
+			{ "id": "q1f2a3b4-7c0d-8e9f-3a2b-8c9d0e1f2a3b", "name": "Home Appliances" }
+		]
+	},
+	{
+		"stock": 82,
+		"name": "Whirlpool Refrigerator",
+		"categories": [
+			{ "id": "q1f2a3b4-7c0d-8e9f-3a2b-8c9d0e1f2a3b", "name": "Home Appliances" }
+		]
+	},
+	{
+		"stock": 49,
+		"name": "Moleskine Classic Notebook Large",
+		"categories": [
+			{ "id": "rr2b3c4d-9e1f-0a2b-6c5d-1e2f3a4b5c6d", "name": "Stationery" }
+		]
+	}
+]
