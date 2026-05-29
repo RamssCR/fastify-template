@@ -45,7 +45,7 @@ export const findOne = async (
 
 export const create = async (
   request: FastifyRequest<{ Body: ProductSchema }>,
-  _reply: FastifyReply,
+  reply: FastifyReply,
 ) => {
   const data = request.body
   const productRepository = request.server.db.getRepository(Product)
@@ -54,11 +54,11 @@ export const create = async (
     data,
   )
 
-  return {
+  reply.code(status.CREATED).send({
     success: true,
     message: 'product created successfully',
     data: product,
-  }
+  })
 }
 
 export const update = async (
