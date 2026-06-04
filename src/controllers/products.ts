@@ -54,7 +54,7 @@ export const create = async (
     data,
   )
 
-  reply.code(status.CREATED).send({
+  return reply.status(status.CREATED).send({
     success: true,
     message: 'product created successfully',
     data: product,
