@@ -8,6 +8,9 @@
     "resolveJsonModule": true,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strictPropertyInitialization": false,
 
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
@@ -18,7 +21,6 @@
     "noImplicitThis": true,
     "noFallthroughCasesInSwitch": true,
     "allowUnusedLabels": true,
-    "erasableSyntaxOnly": true,
     
     "paths": { "#*": ["./src/*"] },
     "types": ["node"],
