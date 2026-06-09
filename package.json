@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node dist/app.js",
     "dev": "tsx --watch --env-file-if-exists=.env src/app.ts",
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsc & tsc-alias -p tsconfig.build.json",
     "lint": "eslint src/**/*.ts --fix",
     "test": "vitest --coverage --reporter=default --reporter=html",
     "test:coverage": "vitest --coverage",
@@ -17,12 +17,21 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1063.0",
+    "@aws-sdk/lib-storage": "^3.1065.0",
+    "@aws-sdk/s3-request-presigner": "^3.1063.0",
     "@fastify/cors": "^11.2.0",
     "@fastify/helmet": "^13.0.2",
+    "@fastify/multipart": "^10.0.0",
     "@fastify/rate-limit": "^10.3.0",
     "@fastify/throttle": "^3.0.2",
     "fastify": "^5.8.5",
+    "fastify-plugin": "^6.0.0",
+    "fastify-s3-buckets": "^2.0.0",
     "http-status": "^2.1.0",
+    "pg": "^8.21.0",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^1.0.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -41,6 +50,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.0.5",
     "prettier": "^3.8.3",
+    "ts-alias": "^0.0.7",
     "tsx": "^4.22.3",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.59.4",
